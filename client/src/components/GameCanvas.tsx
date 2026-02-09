@@ -8,7 +8,7 @@ import { Pause, Play } from "lucide-react";
 const PADDLE_WIDTH = 100;
 const PADDLE_HEIGHT = 16;
 const PADDLE_OFFSET = 50;
-const BALL_RADIUS = 6;
+const BALL_RADIUS = 10;
 const BALL_SPEED_BASE = 6;
 const BLOCK_ROWS = 5;
 const BLOCK_COLS = 8;
